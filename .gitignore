@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+deploy
+
+# Environment variables (keep secrets safe!)
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# Server public
+server/public
+
+# Vite
+vite.config.ts.*
+
+# Archives
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+npm-debug.log*
